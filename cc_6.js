@@ -48,3 +48,18 @@ class Company {
         this.employees.forEach(employee => {
             console.log(employee.describe());
         });
+    }
+}
+
+
+// Created a new company and added the previously created employees and managers to the company. Finally, listed all employees in the company.
+
+let myCompany = new Company();
+
+myCompany.addEmployee(emp1);
+myCompany.addEmployee(emp2);
+myCompany.addEmployee(mgr1);
+myCompany.addEmployee(mrg2);
+
+console.log("All Employees in the Company:");
+myCompany.listEmployees();
